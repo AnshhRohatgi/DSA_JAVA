@@ -1,5 +1,5 @@
 // package demopackage;
-package demopackage.sum.accessibility;
+// package demopackage.sum.accessibility;
 
 
 class A {

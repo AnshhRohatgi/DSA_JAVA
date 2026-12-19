@@ -1,4 +1,4 @@
-package demopackage;
+// package demopackage;
 
 class myclass {
 

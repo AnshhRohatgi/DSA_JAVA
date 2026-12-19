@@ -1,7 +1,7 @@
 
 abstract class engine {
 
-    private String E = "V6";
+    // private String E = "V6";
     private int speed;
     protected int gears;
 
