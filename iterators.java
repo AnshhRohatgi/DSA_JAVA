@@ -81,7 +81,7 @@ public class iterators {
 
         // Queue --->
 
-        Queue<Integer> list6 = new ArrayDeque<>();
+        Deque<Integer> list6 = new ArrayDeque<>();
         list6.add(10);
         list6.add(20);
         list6.add(30);
@@ -111,7 +111,7 @@ public class iterators {
 
         // PriorityQueue --->
 
-        Queue<Integer> list8 = new PriorityQueue<>();
+        java.util.Queue<Integer> list8 = new PriorityQueue<>();
         list8.add(10);
         list8.add(20);
         list8.add(30);

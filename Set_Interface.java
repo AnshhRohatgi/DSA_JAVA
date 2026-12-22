@@ -32,7 +32,7 @@ public class Set_Interface {
         int i2 = Boolean.hashCode(set.contains("Anshh"));
 
         System.out.println(i1 == i2); // False
-        System.out.println(set.equals(map)); // False
+        System.out.println(set.equals((Object) map)); // False
 
         // No constructors 
         // Set<String> set1 = new HashSet<>();
